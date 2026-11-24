@@ -27,7 +27,7 @@ import { tmpdir } from "os";
 import { join, dirname, relative, basename } from "path";
 import { createRequire } from "module";
 
-const PI = "/Users/sergeykostrov/.pi/agent/install/releases/1.6.0/node_modules/@earendil-works/pi-coding-agent";
+const PI = process.env.HOME + "/.pi/agent/install/releases/1.6.0/node_modules/@earendil-works/pi-coding-agent";
 const require = createRequire(PI + "/package.json");
 const { version } = require(PI + "/package.json");
 const { loadSkills } = await import(PI + "/dist/core/skills.js");
